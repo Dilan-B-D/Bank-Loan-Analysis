@@ -1,4 +1,4 @@
-🏦 Bank Loan Analysis | MS SQL Server & Power BI
+#🏦 Bank Loan Analysis | MS SQL Server & Power BI
 
 📌 Project Overview
 
