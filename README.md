@@ -1,4 +1,5 @@
-#🏦 Bank Loan Analysis | MS SQL Server & Power BI
+🏦 Bank Loan Analysis | MS SQL Server & Power BI
+
 
 📌 Project Overview
 
@@ -34,36 +35,36 @@ Excel / CSV – Dataset storage and data source.
 
 1. Summary Dashboard
 
-Total Loan Applications
+  Total Loan Applications
 
-Total Funded Amount
+  Total Funded Amount
 
-Total Amount Received
+  Total Amount Received
 
-Average Interest Rate
+  Average Interest Rate
 
-Average DTI
+  Average DTI
 
-Good Loan vs. Bad Loan KPIs
+  Good Loan vs. Bad Loan KPIs
 
 2. Overview Dashboard
 
-Monthly Loan Trends
+  Monthly Loan Trends
 
-State-wise Loan Analysis
+  State-wise Loan Analysis
 
-Loan Term Analysis
+  Loan Term Analysis
 
-Employee Length Analysis
+  Employee Length Analysis
 
-Loan Purpose Breakdown
+  Loan Purpose Breakdown
 
-Home Ownership Analysis
+  Home Ownership Analysis
 
 3. Details Dashboard
 
-Consolidated view of important loan metrics.
+  Consolidated view of important loan metrics.
 
-Detailed borrower and loan information.
+  Detailed borrower and loan information.
 
-Loan portfolio performance insights.
+  Loan portfolio performance insights.
